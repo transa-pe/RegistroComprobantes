@@ -1,18 +1,14 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<meta name="theme-color" content="#b3122b"><link rel="icon" type="image/png" href="icono.png?v=1"><link rel="apple-touch-icon" href="icono.png?v=1">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#b3122b">
-<title>Registro de Gastos - TRANSA</title>
-  <link rel="icon" type="image/png" href="icono.png?v=1">
-<link rel="apple-touch-icon" href="icono.png?v=1">
-<style>
-  html, body { margin:0; height:100%; background:#f3f4f7; }
-  iframe { border:0; width:100%; height:100%; display:block; }
-</style>
-</head>
-<body>
-  <iframe src="https://script.google.com/macros/s/AKfycbzJi7y27qdTYVKiR13O3C22pTfEfaleNY_rXcR6_mdJvkiqBEwN8TROGCIgaaNeY0IGKA/exec" title="Registro de Gastos"></iframe>
-</body>
-</html>
+<meta name="referrer" content="no-referrer">
+<title>TRANSA · Registro de gastos</title>
+<style>body{font:18px system-ui;color:#122037;margin:12vh auto;padding:24px;max-width:32rem}a{color:#981433}</style>
+<h1>TRANSA</h1>
+<p>Abriendo la nueva aplicación…</p>
+<a href="https://transa-registro.transa-peru.workers.dev/#inicio">Continuar a TRANSA</a>
+<script>
+const fragment = /^#grupo=grupo_[a-f0-9]{32}$/.test(location.hash) ? location.hash : '#inicio';
+location.replace('https://transa-registro.transa-peru.workers.dev/' + fragment);
+</script></html>
